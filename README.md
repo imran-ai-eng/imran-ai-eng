@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Imran Ansari 👋
 
-<!--
-**imran-ai-eng/imran-ai-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python | SQL | Excel | Power BI | Machine Learning
 
-Here are some ideas to get you started:
+I'm a B.Tech Computer Science graduate interested in Data Analytics and Machine Learning. I enjoy working with data, building dashboards, and developing Python-based projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- Python, Pandas, NumPy
+- SQL, MySQL
+- Microsoft Excel
+- Power BI
+- Matplotlib, Seaborn
+- Basic Machine Learning
+
+### Projects
+- Zomato Data Analysis – Python
+- PhonePe Transaction Dashboard – Power BI
+- Vrinda Store Data Analysis – Excel
+- Phone Price Prediction – Machine Learning
+- Heart Disease Prediction – Machine Learning
+
+### Connect With Me
+- LinkedIn: https://www.linkedin.com/in/ansariimran9936
+- GitHub: https://github.com/imran-ai-eng
